@@ -1,0 +1,1232 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>东北猛男舞_东北猛男舞视频_东北猛男舞创作者</title>
+<meta name="description" content="东北猛男舞官方网站，专注东北猛男舞原创高清视频与内容生态，汇聚专业创作者，持续运营值得信赖的视频品牌社区。">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23161a22'/%3E%3Cpath d='M20 34l10-14v8h14l-10 14v-8z' fill='%23ff4d2e'/%3E%3C/svg%3E">
+<style>
+:root{
+  --ink:#14171d;
+  --ink-2:#22262f;
+  --paper:#f6f2ea;
+  --paper-2:#efe9dd;
+  --red:#e5432b;
+  --red-2:#ff6a4d;
+  --gold:#c9a227;
+  --grey:#6f6a61;
+  --line:#d9d2c4;
+  --radius:14px;
+  --max:1180px;
+  --sticky-offset:112px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,sans-serif;
+  background:var(--paper);
+  color:var(--ink);
+  line-height:1.75;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;display:block}
+a{color:inherit;text-decoration:none}
+h1,h2,h3,h4{margin:0;line-height:1.28;letter-spacing:.3px}
+p{margin:0 0 1em}
+section{scroll-margin-top:var(--sticky-offset)}
+.wrap{max-width:var(--max);margin:0 auto;padding:0 22px}
+
+/* ===== 公告条 + 页头 吸顶 ===== */
+.sticky-shell{position:sticky;top:0;z-index:60;box-shadow:0 2px 0 rgba(20,23,29,.06)}
+.announce{
+  background:linear-gradient(90deg,#161a22,#2a1b18 55%,#3a1512);
+  color:#f3ece0;font-size:13px;letter-spacing:.4px;
+}
+.announce .wrap{display:flex;align-items:center;gap:14px;padding-top:9px;padding-bottom:9px;overflow:hidden}
+.announce .dot{width:7px;height:7px;border-radius:50%;background:var(--red-2);flex:none;box-shadow:0 0 0 0 rgba(255,106,77,.6);animation:pulse 2.4s infinite}
+@keyframes pulse{0%{box-shadow:0 0 0 0 rgba(255,106,77,.55)}70%{box-shadow:0 0 0 9px rgba(255,106,77,0)}100%{box-shadow:0 0 0 0 rgba(255,106,77,0)}}
+.announce .tag{flex:none;background:var(--red);color:#fff;font-size:11px;padding:2px 8px;border-radius:3px;letter-spacing:1px}
+.announce p{margin:0;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;flex:1}
+.announce a{color:#ffcf9e;border-bottom:1px dashed rgba(255,207,158,.5);flex:none;font-size:12px}
+header.site{
+  background:rgba(246,242,234,.94);backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.navbar{display:flex;align-items:center;gap:26px;padding:14px 0}
+.brand{display:flex;align-items:center;gap:11px;flex:none}
+.brand .mark{
+  width:42px;height:42px;border-radius:11px;background:var(--ink);
+  display:grid;place-items:center;color:var(--red-2);font-weight:900;font-size:20px;
+  transform:rotate(-3deg);
+}
+.brand b{font-size:19px;letter-spacing:1px;display:block;line-height:1.15}
+.brand span{font-size:10.5px;color:var(--grey);letter-spacing:2.6px}
+nav.main{display:flex;gap:22px;font-size:14.5px;flex:1;min-width:0}
+nav.main a{padding:6px 0;position:relative;color:var(--ink-2);white-space:nowrap}
+nav.main a::after{content:"";position:absolute;left:0;bottom:0;height:2px;width:0;background:var(--red);transition:width .25s}
+nav.main a:hover::after{width:100%}
+.searchbox{display:flex;align-items:center;gap:0;background:#fff;border:1px solid var(--line);border-radius:999px;overflow:hidden;flex:none}
+.searchbox input{border:0;outline:0;background:transparent;padding:9px 14px;width:160px;font-size:13.5px;font-family:inherit}
+.searchbox button{border:0;background:var(--ink);color:#fff;padding:9px 16px;font-size:13px;cursor:pointer;font-family:inherit}
+.searchbox button:hover{background:var(--red)}
+.burger{display:none;background:none;border:1px solid var(--line);border-radius:9px;padding:8px 10px;cursor:pointer;font-size:16px}
+#searchFeedback{font-size:12.5px;color:var(--red);padding:0 0 10px;display:none}
+.mobile-nav{display:none;flex-direction:column;border-top:1px dashed var(--line);padding:6px 0 12px}
+.mobile-nav a{padding:11px 4px;border-bottom:1px solid rgba(0,0,0,.05);font-size:15px}
+.mobile-nav.open{display:flex}
+
+/* ===== HERO ===== */
+.hero{position:relative;overflow:hidden;background:var(--ink);color:#f4efe6}
+.hero::before{
+  content:"";position:absolute;inset:0;
+  background:radial-gradient(900px 420px at 82% 8%, rgba(229,67,43,.28), transparent 62%),
+             radial-gradient(620px 380px at 8% 92%, rgba(201,162,39,.18), transparent 60%);
+  pointer-events:none;
+}
+.hero-grid{position:relative;display:grid;grid-template-columns:1fr 1fr;gap:44px;align-items:center;padding:56px 0 62px;minmax(0,1fr)}
+.hero h1{font-size:clamp(34px,5vw,60px);font-weight:900;letter-spacing:1px;line-height:1.14}
+.hero h1 em{font-style:normal;color:var(--red-2);display:inline-block;position:relative}
+.hero h1 em::after{content:"";position:absolute;left:0;right:0;bottom:4px;height:8px;background:rgba(229,67,43,.28);z-index:-1;border-radius:3px}
+.hero .kicker{font-size:13px;letter-spacing:5px;color:#c7bda9;margin-bottom:14px}
+.hero .lead{font-size:16.5px;color:#d9d2c4;max-width:34em}
+.hero .intro{font-size:14.5px;color:#b9b1a2;border-left:3px solid var(--red);padding-left:14px;margin-top:18px}
+.hero-actions{display:flex;flex-wrap:wrap;gap:12px;margin-top:26px}
+.btn{display:inline-flex;align-items:center;gap:8px;padding:12px 22px;border-radius:999px;font-size:14.5px;font-weight:600;cursor:pointer;border:1px solid transparent;font-family:inherit;transition:transform .16s,box-shadow .16s,background .16s}
+.btn:hover{transform:translateY(-2px)}
+.btn-primary{background:var(--red);color:#fff;box-shadow:0 10px 22px -10px rgba(229,67,43,.85)}
+.btn-primary:hover{background:#f4512f}
+.btn-ghost{background:transparent;color:#f4efe6;border-color:rgba(255,255,255,.35)}
+.btn-ghost:hover{border-color:#fff}
+.hero-stats{display:flex;gap:14px;flex-wrap:wrap;margin-top:30px}
+.stat{background:rgba(255,255,255,.055);border:1px solid rgba(255,255,255,.12);border-radius:12px;padding:12px 18px;min-width:118px}
+.stat b{display:block;font-size:24px;color:#fff;font-weight:800;line-height:1.2}
+.stat span{font-size:11.5px;letter-spacing:1.4px;color:#a9a193}
+.hero-art{position:relative;border-radius:18px;overflow:hidden;border:1px solid rgba(255,255,255,.14);box-shadow:0 30px 60px -30px rgba(0,0,0,.9)}
+.hero-art img{width:100%;aspect-ratio:4/3;object-fit:cover}
+.hero-badge{position:absolute;left:16px;bottom:16px;background:rgba(20,23,29,.82);backdrop-filter:blur(6px);border:1px solid rgba(255,255,255,.16);border-radius:10px;padding:8px 14px;font-size:12.5px;letter-spacing:1px;color:#f0e8d8}
+.hero-strip{position:relative;border-top:1px solid rgba(255,255,255,.1);padding:14px 0}
+.hero-strip .wrap{display:flex;gap:30px;flex-wrap:wrap;font-size:12.5px;letter-spacing:2px;color:#9c948462}
+.hero-strip span{color:#9c9484;white-space:nowrap}
+
+/* ===== 通用板块 ===== */
+.sec{padding:64px 0}
+.sec-head{display:flex;align-items:flex-end;justify-content:space-between;gap:22px;flex-wrap:wrap;margin-bottom:30px}
+.sec-head .eyebrow{font-size:12px;letter-spacing:4px;color:var(--red);font-weight:700;margin-bottom:8px}
+.sec-head h2{font-size:clamp(24px,3vw,34px);font-weight:900}
+.sec-head p{color:var(--grey);font-size:14px;max-width:46em;margin:8px 0 0}
+.sec-head .side-link{font-size:13px;color:var(--grey);border-bottom:1px solid var(--line);padding-bottom:2px}
+.sec-head .side-link:hover{color:var(--red);border-color:var(--red)}
+.bg-alt{background:var(--paper-2)}
+.bg-ink{background:var(--ink);color:#eee7da}
+.bg-ink .eyebrow{color:var(--red-2)}
+.bg-ink .sec-head p{color:#9c9484}
+
+/* 关键词解析 */
+.analysis{display:grid;grid-template-columns:minmax(0,1.55fr) minmax(0,1fr);gap:44px}
+.analysis h3{font-size:19px;margin:26px 0 8px;padding-left:12px;border-left:4px solid var(--red)}
+.analysis h3:first-child{margin-top:0}
+.analysis p{font-size:15px;color:#33302a}
+.analysis .aside-card{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:24px;height:max-content}
+.analysis .aside-card h4{font-size:15px;letter-spacing:1px;margin-bottom:14px}
+.kw-tags{display:flex;flex-wrap:wrap;gap:8px}
+.kw-tags span{font-size:12.5px;background:var(--paper-2);border:1px solid var(--line);border-radius:999px;padding:4px 12px;color:#4a453c}
+.aside-note{font-size:13px;color:var(--grey);margin-top:16px;border-top:1px dashed var(--line);padding-top:14px}
+
+/* M2 焦点 一大幅 + 文字列表 */
+.focus{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,1fr);gap:32px}
+.focus-main{background:#fff;border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;transition:box-shadow .2s,transform .2s}
+.focus-main:hover{box-shadow:0 18px 38px -22px rgba(20,23,29,.45);transform:translateY(-3px)}
+.focus-main .thumb{position:relative}
+.focus-main img{width:100%;aspect-ratio:16/9;object-fit:cover}
+.focus-main .play{position:absolute;left:14px;top:14px;background:rgba(20,23,29,.8);color:#fff;font-size:11.5px;padding:4px 10px;border-radius:4px;letter-spacing:1px}
+.focus-main .body{padding:22px 24px 24px}
+.focus-main h3{font-size:22px;margin-bottom:10px}
+.focus-main p{font-size:14.5px;color:#4a453c}
+.focus-list{display:flex;flex-direction:column;gap:0}
+.focus-item{display:grid;grid-template-columns:auto minmax(0,1fr);gap:16px;padding:16px 0;border-bottom:1px dashed var(--line);align-items:start}
+.focus-item:first-child{padding-top:0}
+.focus-item .idx{font-size:26px;font-weight:900;color:var(--line);line-height:1;font-family:Georgia,serif}
+.focus-item h4{font-size:16px;margin-bottom:5px}
+.focus-item p{font-size:13.5px;color:var(--grey);margin:0 0 6px}
+.focus-item .meta{font-size:12px;color:#8b8578}
+
+/* 标签 */
+.tagline{display:flex;gap:8px;flex-wrap:wrap;margin:12px 0 0}
+.tag{font-size:11.5px;padding:3px 10px;border-radius:4px;background:rgba(229,67,43,.1);color:var(--red);border:1px solid rgba(229,67,43,.22);letter-spacing:.5px}
+.tag.grey{background:rgba(20,23,29,.05);color:var(--grey);border-color:var(--line)}
+
+/* 视频条目列表 */
+.vlist{display:flex;flex-direction:column;gap:12px}
+.vrow{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:18px;align-items:center;background:#fff;border:1px solid var(--line);border-radius:12px;padding:16px 20px;transition:border-color .2s,transform .2s,box-shadow .2s}
+.vrow:hover{border-color:var(--red);transform:translateX(3px);box-shadow:-4px 0 0 0 var(--red)}
+.vrow h4{font-size:16.5px;margin-bottom:5px}
+.vrow p{font-size:13.5px;color:var(--grey);margin:0 0 8px}
+.vrow .meta{font-size:12px;color:#8b8578;display:flex;gap:14px;flex-wrap:wrap;margin-top:6px}
+.vrow .act{display:flex;gap:8px;flex:none;align-items:center}
+.iconbtn{border:1px solid var(--line);background:#fff;border-radius:999px;padding:7px 13px;font-size:12.5px;cursor:pointer;font-family:inherit;color:#4a453c;display:inline-flex;gap:6px;align-items:center;transition:all .16s}
+.iconbtn:hover{border-color:var(--red);color:var(--red)}
+.iconbtn.liked{background:rgba(229,67,43,.1);border-color:var(--red);color:var(--red)}
+.iconbtn.saved .ic{color:var(--red)}
+
+/* 双列卡片 */
+.cardgrid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:26px}
+.vcard{background:#fff;border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;display:flex;flex-direction:column;transition:transform .2s,box-shadow .2s}
+.vcard:hover{transform:translateY(-4px);box-shadow:0 20px 40px -26px rgba(20,23,29,.5)}
+.vcard img{width:100%;aspect-ratio:16/9;object-fit:cover}
+.vcard .body{padding:18px 20px 20px;display:flex;flex-direction:column;flex:1}
+.vcard h4{font-size:17px;margin-bottom:8px}
+.vcard p{font-size:13.5px;color:var(--grey);flex:1}
+.vcard .meta{font-size:12px;color:#8b8578;margin-top:10px;display:flex;gap:12px;flex-wrap:wrap}
+
+/* 专题 */
+.specials{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:24px}
+.special{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:24px;display:flex;flex-direction:column;gap:12px}
+.special .status{font-size:11.5px;letter-spacing:1px;color:var(--red);border:1px solid rgba(229,67,43,.3);border-radius:999px;padding:3px 10px;align-self:flex-start}
+.special h3{font-size:18px}
+.special > p{font-size:13.5px;color:var(--grey);margin:0}
+.special ul{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:8px;border-top:1px dashed var(--line);padding-top:12px}
+.special li{font-size:13px;color:#3c3933;padding-left:16px;position:relative}
+.special li::before{content:"";position:absolute;left:0;top:9px;width:6px;height:6px;border-radius:50%;background:var(--gold)}
+
+/* 作者：双列简介 */
+.authors{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:22px}
+.author{display:grid;grid-template-columns:auto minmax(0,1fr);gap:18px;background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:22px;transition:border-color .2s,box-shadow .2s}
+.author:hover{border-color:var(--ink);box-shadow:0 14px 30px -22px rgba(20,23,29,.55)}
+.avatar{width:58px;height:58px;border-radius:50%;display:grid;place-items:center;font-weight:900;font-size:22px;color:#fff;flex:none;letter-spacing:1px}
+.author h3{font-size:16.5px;margin-bottom:2px}
+.author .field{font-size:12px;color:var(--red);letter-spacing:1px;margin-bottom:8px}
+.author p{font-size:13.2px;color:var(--grey);margin:0 0 10px}
+.author .nums{font-size:12px;color:#8b8578;display:flex;gap:14px;flex-wrap:wrap}
+.author .nums b{color:var(--ink)}
+
+/* 评论 双列短评 */
+.comments{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px}
+.comment{background:#fff;border:1px solid var(--line);border-radius:12px;padding:20px 22px;position:relative}
+.comment .quote{position:absolute;right:20px;top:12px;font-size:42px;line-height:1;color:rgba(229,67,43,.14);font-family:Georgia,serif}
+.comment .who{display:flex;align-items:center;gap:10px;margin-bottom:10px}
+.comment .who .avatar{width:34px;height:34px;font-size:14px}
+.comment .who b{font-size:13.5px}
+.comment .who span{font-size:11.5px;color:#9a9384}
+.comment p{font-size:13.6px;color:#3c3933;margin:0}
+.comment .stars{color:var(--gold);font-size:12px;letter-spacing:2px;margin-top:10px}
+
+/* 数据榜单 */
+.boards{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:24px}
+.board{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:22px}
+.board h3{font-size:16.5px;display:flex;justify-content:space-between;align-items:center;margin-bottom:14px}
+.board h3 small{font-size:11px;color:var(--grey);letter-spacing:1px;font-weight:400}
+.board ol{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:11px}
+.board li{display:grid;grid-template-columns:22px minmax(0,1fr) auto;gap:10px;font-size:13.5px;align-items:baseline}
+.board li .r{font-weight:900;color:var(--line);font-family:Georgia,serif;font-size:15px}
+.board li:nth-child(1) .r{color:var(--red)}
+.board li:nth-child(2) .r{color:var(--gold)}
+.board li:nth-child(3) .r{color:#b0875b}
+.board li span{color:#8b8578;font-size:12px;white-space:nowrap}
+.board li b{font-weight:500}
+
+/* 品牌故事时间线 */
+.timeline{position:relative;padding-left:30px;border-left:2px solid var(--line);display:flex;flex-direction:column;gap:30px;max-width:820px}
+.tl-item{position:relative}
+.tl-item::before{content:"";position:absolute;left:-38px;top:6px;width:14px;height:14px;border-radius:50%;background:var(--red);border:3px solid var(--paper)}
+.tl-item .yr{font-size:12px;letter-spacing:2px;color:var(--red);font-weight:700}
+.tl-item h3{font-size:17px;margin:4px 0 6px}
+.tl-item p{font-size:14px;color:#4a453c;margin:0}
+
+/* 图文索引 */
+.idxgrid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:22px}
+.idxcard{background:#fff;border:1px solid var(--line);border-radius:12px;overflow:hidden;transition:transform .2s,box-shadow .2s}
+.idxcard:hover{transform:translateY(-3px);box-shadow:0 16px 32px -24px rgba(20,23,29,.5)}
+.idxcard img{width:100%;aspect-ratio:16/10;object-fit:cover}
+.idxcard .body{padding:16px 18px 18px}
+.idxcard h3{font-size:15.5px;margin-bottom:6px}
+.idxcard p{font-size:13px;color:var(--grey);margin:0}
+
+/* 企业动态 / 更新日志 */
+.updates{display:flex;flex-direction:column;gap:0}
+.update{display:grid;grid-template-columns:120px minmax(0,1fr);gap:20px;padding:18px 0;border-bottom:1px solid var(--line);align-items:baseline}
+.update:first-child{border-top:1px solid var(--line)}
+.update time{font-size:12.5px;color:var(--grey);letter-spacing:1px}
+.update h3{font-size:15.5px;margin-bottom:4px}
+.update p{font-size:13.5px;color:var(--grey);margin:0}
+
+/* 合作品牌 */
+.partners{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px}
+.partner{border:1px dashed var(--line);border-radius:12px;padding:22px 14px;text-align:center;font-size:14.5px;font-weight:700;letter-spacing:1px;color:#3c3933;background:#fff;transition:border-color .2s,color .2s}
+.partner:hover{border-color:var(--red);color:var(--red)}
+.partner small{display:block;font-size:11px;color:var(--grey);font-weight:400;letter-spacing:2px;margin-top:4px}
+
+/* FAQ */
+.faq{max-width:860px;display:flex;flex-direction:column;gap:10px}
+details{background:#fff;border:1px solid var(--line);border-radius:10px;padding:0 18px;overflow:hidden}
+details[open]{border-color:var(--red)}
+summary{cursor:pointer;padding:16px 0;font-size:15px;font-weight:600;list-style:none;display:flex;justify-content:space-between;align-items:center;gap:16px}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"+";font-size:20px;color:var(--red);flex:none;font-weight:400;transition:transform .2s}
+details[open] summary::after{content:"−"}
+details p{font-size:13.8px;color:var(--grey);padding-bottom:16px;margin:0}
+
+/* 投稿 / 联系 */
+.submit-wrap{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);gap:30px;align-items:center;background:var(--ink);border-radius:18px;padding:38px;color:#eee7da}
+.submit-wrap h2{font-size:clamp(22px,2.6vw,30px);margin-bottom:10px}
+.submit-wrap p{color:#a9a193;font-size:14.5px;margin:0}
+.submit-wrap .btns{display:flex;gap:12px;flex-wrap:wrap;margin-top:20px}
+
+/* 页脚 */
+footer{background:#0f1218;color:#8f8878;padding:52px 0 26px;font-size:13.5px}
+.footgrid{display:grid;grid-template-columns:1.6fr 1fr 1fr 1fr;gap:34px}
+footer h4{color:#e6dfd0;font-size:14px;margin-bottom:14px;letter-spacing:1px}
+footer a{display:block;padding:4px 0;color:#8f8878}
+footer a:hover{color:var(--red-2)}
+footer .fbrand b{color:#fff;font-size:17px;letter-spacing:1px}
+footer .fbrand p{margin-top:10px;font-size:13px;line-height:1.8;max-width:34em}
+.foot-bottom{border-top:1px solid rgba(255,255,255,.08);margin-top:34px;padding-top:18px;display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;font-size:12.5px;color:#6f6a61}
+
+/* 悬浮交互 */
+#toast{position:fixed;left:50%;bottom:34px;transform:translate(-50%,20px);background:var(--ink);color:#fff;padding:12px 22px;border-radius:999px;font-size:13.5px;opacity:0;pointer-events:none;transition:all .3s;z-index:200;box-shadow:0 14px 30px -12px rgba(0,0,0,.6)}
+#toast.show{opacity:1;transform:translate(-50%,0)}
+#topBtn{position:fixed;right:24px;bottom:26px;width:46px;height:46px;border-radius:50%;background:var(--red);color:#fff;border:0;cursor:pointer;font-size:18px;display:none;z-index:150;box-shadow:0 12px 26px -10px rgba(229,67,43,.9)}
+#topBtn.show{display:block}
+dialog{border:0;border-radius:16px;padding:0;max-width:460px;width:92%;box-shadow:0 30px 70px -20px rgba(0,0,0,.5)}
+dialog::backdrop{background:rgba(15,18,24,.62);backdrop-filter:blur(3px)}
+.dlg-head{display:flex;justify-content:space-between;align-items:center;padding:20px 24px;border-bottom:1px solid var(--line)}
+.dlg-head h3{font-size:17px}
+.dlg-head button{border:0;background:none;font-size:22px;cursor:pointer;color:var(--grey);line-height:1}
+.dlg-body{padding:22px 24px 26px;font-size:14px;color:#3c3933}
+.dlg-body label{display:block;font-size:13px;margin:12px 0 6px;color:var(--grey)}
+.dlg-body input,.dlg-body textarea,.dlg-body select{width:100%;border:1px solid var(--line);border-radius:9px;padding:10px 12px;font-family:inherit;font-size:14px;outline:0;background:var(--paper)}
+.dlg-body input:focus,.dlg-body textarea:focus,.dlg-body select:focus{border-color:var(--red)}
+.dlg-body .btn{margin-top:18px;width:100%;justify-content:center}
+
+@media(max-width:980px){
+  nav.main,.searchbox{display:none}
+  .burger{display:block;margin-left:auto}
+  .hero-grid{grid-template-columns:1fr;gap:30px;padding:40px 0 46px}
+  .analysis{grid-template-columns:1fr;gap:30px}
+  .focus{grid-template-columns:1fr}
+  .cardgrid,.authors,.comments,.boards,.specials,.idxgrid{grid-template-columns:1fr}
+  .partners{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .footgrid{grid-template-columns:1fr 1fr}
+  .submit-wrap{grid-template-columns:1fr;padding:28px}
+  .update{grid-template-columns:1fr;gap:4px}
+}
+@media(max-width:560px){
+  .announce p{font-size:12px}
+  .announce a{display:none}
+  .vrow{grid-template-columns:1fr}
+  .vrow .act{margin-top:4px}
+  .footgrid{grid-template-columns:1fr}
+  .hero-stats{gap:10px}
+  .stat{min-width:0;flex:1 1 40%}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<div class="sticky-shell">
+  <div class="announce">
+    <div class="wrap">
+      <span class="dot" aria-hidden="true"></span>
+      <span class="tag">官方发布</span>
+      <p>「猛男舞·冬训季」第 12 期正片今日上线，同步开放线下合练报名 · 新增 3 支高清原创作品 · 创作者激励计划更新</p>
+      <a href="#updates">查看全部更新 →</a>
+    </div>
+  </div>
+  <header class="site">
+    <div class="wrap">
+      <div class="navbar">
+        <a class="brand" href="#top" aria-label="东北猛男舞官网首页">
+          <span class="mark">猛</span>
+          <span><b>东北猛男舞</b><span>DONGBEI MENGNAN DANCE</span></span>
+        </a>
+        <nav class="main" aria-label="主导航">
+          <a href="#about">品牌解析</a>
+          <a href="#hot">热门内容</a>
+          <a href="#special">专题企划</a>
+          <a href="#authors">创作者</a>
+          <a href="#boards">榜单数据</a>
+          <a href="#story">品牌故事</a>
+          <a href="#faq">帮助中心</a>
+        </nav>
+        <form class="searchbox" id="searchForm" role="search">
+          <input id="searchInput" type="search" placeholder="搜索舞队、教程、城市" aria-label="站内搜索">
+          <button type="submit">搜索</button>
+        </form>
+        <button class="burger" id="burger" aria-expanded="false" aria-controls="mobileNav">☰ 菜单</button>
+      </div>
+      <div id="searchFeedback" role="status"></div>
+      <nav class="mobile-nav" id="mobileNav" aria-label="移动端导航">
+        <a href="#about">品牌解析</a>
+        <a href="#hot">热门内容</a>
+        <a href="#special">专题企划</a>
+        <a href="#authors">创作者</a>
+        <a href="#boards">榜单数据</a>
+        <a href="#story">品牌故事</a>
+        <a href="#updates">企业动态</a>
+        <a href="#faq">帮助中心</a>
+        <a href="#submit">投稿入口</a>
+      </nav>
+    </div>
+  </header>
+</div>
+
+<main id="top">
+
+  <!-- ============ 首屏 ============ -->
+  <section class="hero" aria-labelledby="heroTitle">
+    <div class="wrap">
+      <div class="hero-grid">
+        <div>
+          <p class="kicker">品 牌 官 网 · 官 方 发 布</p>
+          <h1 id="heroTitle">东北猛男舞</h1>
+          <p class="lead">一支从城市广场、澡堂门口与婚庆舞台里长出来的舞蹈品牌。我们相信身体的力量不需要修饰，节奏一起，谁都能成为主角。</p>
+          <p class="intro">作为国内深耕东北猛男舞垂直领域的企业级视频平台，东北猛男舞官方网站持续输出原创、正版、高清的舞蹈影像，为创作者搭建值得信赖的内容生态，也为每一座城市留下真实、温暖的现场。</p>
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="#hot">▶ 观看正片</a>
+            <a class="btn btn-ghost" href="#submit">投稿你的作品</a>
+            <a class="btn btn-ghost" href="#special">冬训季专题</a>
+          </div>
+          <div class="hero-stats">
+            <div class="stat"><b data-count="3860">0</b><span>原创视频</span></div>
+            <div class="stat"><b data-count="126">0</b><span>签约创作者</span></div>
+            <div class="stat"><b data-count="48">0</b><span>覆盖城市</span></div>
+          </div>
+        </div>
+        <div class="hero-art">
+          <img src="data:image/svg+xml;utf8,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 800 600'%3E%3Cdefs%3E%3ClinearGradient id='bg' x1='0' y1='0' x2='1' y2='1'%3E%3Cstop offset='0' stop-color='%231b1210'/%3E%3Cstop offset='0.55' stop-color='%23322018'/%3E%3Cstop offset='1' stop-color='%2352130c'/%3E%3C/linearGradient%3E%3CradialGradient id='spot' cx='0.5' cy='0.28' r='0.6'%3E%3Cstop offset='0' stop-color='%23ffb27a' stop-opacity='0.55'/%3E%3Cstop offset='1' stop-color='%23ffb27a' stop-opacity='0'/%3E%3C/radialGradient%3E%3C/defs%3E%3Crect width='800' height='600' fill='url(%23bg)'/%3E%3Crect width='800' height='600' fill='url(%23spot)'/%3E%3Cg opacity='0.22' stroke='%23ff8a5c' stroke-width='2'%3E%3Cpath d='M0 470h800M0 500h800M0 530h800'/%3E%3C/g%3E%3Cg%3E%3Ccircle cx='400' cy='300' r='150' fill='none' stroke='%23e5432b' stroke-width='3' opacity='0.55' stroke-dasharray='12 10'/%3E%3Ccircle cx='400' cy='300' r='108' fill='none' stroke='%23c9a227' stroke-width='2' opacity='0.45'/%3E%3C/g%3E%3Cg fill='%23f4e6d4'%3E%3Ccircle cx='400' cy='196' r='34'/%3E%3Cpath d='M356 246c0-22 20-36 44-36s44 14 44 36l14 96h-116z'/%3E%3Cpath d='M356 258l-52-42 14-18 58 40zM444 258l52-42-14-18-58 40z'/%3E%3Cpath d='M370 336h22l-8 92 26 6-4 20-36-8zM430 336h-22l8 92-26 6 4 20 36-8z'/%3E%3C/g%3E%3Cg fill='%23e5432b'%3E%3Cpath d='M296 120l16 34-36-6zM512 150l-16 34 36-6zM258 262l-28 18 4-32zM548 262l28 18-4-32z'/%3E%3C/g%3E%3Cg fill='%23f7d9a8' opacity='0.9'%3E%3Ccircle cx='150' cy='110' r='5'/%3E%3Ccircle cx='660' cy='98' r='4'/%3E%3Ccircle cx='700' cy='330' r='6'/%3E%3Ccircle cx='110' cy='390' r='4'/%3E%3C/g%3E%3Cg fill='%23f4e6d4' opacity='0.5'%3E%3Crect x='60' y='520' width='120' height='8' rx='4'/%3E%3Crect x='620' y='520' width='120' height='8' rx='4'/%3E%3C/g%3E%3Ctext x='400' y='560' text-anchor='middle' font-family='sans-serif' font-size='26' letter-spacing='14' fill='%23f4e6d4' opacity='0.8'%3E猛 男 舞%3C/text%3E%3C/svg%3E" alt="东北猛男舞品牌首屏主视觉，红色舞台光影中的正面舞者剪影" width="800" height="600">
+          <span class="hero-badge">冬训季 · 第 12 期正片</span>
+        </div>
+      </div>
+    </div>
+    <div class="hero-strip">
+      <div class="wrap">
+        <span>原 创 正 版</span><span>高 清 制 作</span><span>社 区 共 创</span><span>城 市 现 场</span><span>持 续 运 营</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ 品牌解析（关键词解析，800 字以上） ============ -->
+  <section class="sec" id="about" aria-labelledby="aboutTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <div>
+          <p class="eyebrow">品 牌 解 析</p>
+          <h2 id="aboutTitle">东北猛男舞是什么：一份给新观众的品牌说明书</h2>
+          <p>从名称由来、身体美学、内容生态到社区规则，这一节用四段话把东北猛男舞讲清楚。</p>
+        </div>
+        <a class="side-link" href="#hot">先看内容 →</a>
+      </div>
+      <div class="analysis">
+        <div>
+          <h3>一、名字里有地理，也有气质</h3>
+          <p>“东北猛男舞”这个名字，最早出现在城市广场的围观人群里。观众看着一群身材壮实、动作利落的男人在音乐里齐刷刷摆手、踏步、转身，随口就喊出这四个字。后来它被舞者们自己接过来用，变成一种带着自嘲和底气的自称。东北是地理上的起点，它指向寒冷漫长的冬天、拥挤热闹的澡堂、婚庆舞台上必须撑住全场的硬活；猛男是气质上的夸张，它并非形容肌肉，而是形容一种“不躲闪”的表演状态——动作要大，表情要稳，摔了也要把地板拍响再站起来。东北猛男舞官方网站把这个名字完整保留，是因为它足够真实，任何人都能一眼记住它从哪里来。</p>
+          <h3>二、身体美学：把日常力气变成节奏</h3>
+          <p>东北猛男舞的动作体系并不复杂，但极其讲究重心。它的基础是三组动作：低位踏步、双臂开合、以及被舞者称作“扛”的肩背发力。低位踏步让人扎在地上，双臂开合制造视觉张力，“扛”则把肩背的厚重感变成一种节奏型的表达。它吸收了秧歌的扭、健身的爆发、还有点街舞的切分，但最终落在“普通人能学会”这件事上。我们不做需要十年基本功才敢上场的舞蹈，东北猛男舞的评价标准不是像不像专业舞者，而是敢不敢把身体完全交出去。因此在平台上，你会看到三十岁的货车司机、五十岁的社区大爷、刚下班还穿着工装的外卖员，同框跳同一段八拍。这种多元与包容，是东北猛男舞生态的底色，也是它区别于其他舞蹈品类最清晰的地方。</p>
+          <h3>三、内容生态：一段舞的完整生命周期</h3>
+          <p>一段东北猛男舞从出现到被记住，要经过完整的链路：广场或客厅里的初排、手机横屏的第一次试拍、创作者剪辑上传、平台审核与推荐、评论区里观众贡献的本地化改编，最后回到线下合练被再次演绎。东北猛男舞官方网站把这条链路做成了产品：上传入口支持高清原片与多机位素材，创作者后台提供分镜模板与版权声明工具，评论区按城市聚合，方便同城舞队互相约练。我们坚持原创与正版，所有成片都会标注编舞与摄影署名，未经授权的搬运会被下架。这不是刁难，而是让创作这件事可以持续运营下去的基本秩序。截至目前，平台累计原创视频超过三千八百条，签约创作者一百二十余位，覆盖四十八座城市，从哈尔滨到昆明，从县城广场到城市天台，内容生态的广度正是这个品牌的行业影响力所在。</p>
+          <h3>四、社区规则：用户至上，也要说清楚边界</h3>
+          <p>东北猛男舞的社区有一条被反复强调的原则：可以热闹，不可以冒犯。我们鼓励夸张的服化道、鼓励把舞跳成喜剧、鼓励评论区互相打趣，但坚决拒绝以身材、年龄、地域为由的攻击。平台设置了三层反馈机制：作品页一键举报、评论区折叠与人工复核、以及每月一次的社区共建投票。同时，我们对创作者提出了明确要求：拍摄他人需取得同意，公共场所拍摄不得影响通行，商业合作必须标注。作为一家持续运营的企业，东北猛男舞希望自己是一个值得信赖的平台——它既让业余舞者被看见，也让合作品牌对内容品质放心。我们相信，照顾好每一个第一次上传视频的人，比制造一次爆款更重要。</p>
+        </div>
+        <aside class="aside-card">
+          <h4>关键词速览</h4>
+          <div class="kw-tags">
+            <span>东北猛男舞</span><span>原创舞蹈</span><span>广场现场</span><span>身体美学</span>
+            <span>城市合练</span><span>编舞教学</span><span>创作者激励</span><span>内容生态</span>
+          </div>
+          <p class="aside-note">本页中出现的“东北猛男舞”均指平台所运营的舞蹈品类与品牌名。想更系统地了解动作细节，可前往热门内容区的教程条目。</p>
+        </aside>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ 热门内容：一大幅 + 文字列表 ============ -->
+  <section class="sec bg-alt" id="hot" aria-labelledby="hotTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <div>
+          <p class="eyebrow">热 门 内 容</p>
+          <h2 id="hotTitle">东北猛男舞本周精选：一个焦点，四段值得反复看的现场</h2>
+          <p>每周由编辑部与社区共同挑选。重点作品配封面，其余以文字条目呈现完整信息。</p>
+        </div>
+        <a class="side-link" href="#boards">看热度榜 →</a>
+      </div>
+
+      <div class="focus">
+        <article class="focus-main">
+          <div class="thumb">
+            <img src="data:image/svg+xml;utf8,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 800 450'%3E%3Cdefs%3E%3ClinearGradient id='a' x1='0' y1='0' x2='1' y2='1'%3E%3Cstop offset='0' stop-color='%23230f0c'/%3E%3Cstop offset='1' stop-color='%23631b0e'/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect width='800' height='450' fill='url(%23a)'/%3E%3Cg stroke='%23ff9a6b' opacity='0.35' stroke-width='2'%3E%3Cpath d='M40 400L180 250M760 400L620 250M400 30v120'/%3E%3C/g%3E%3Cg fill='%23f6e3c8'%3E%3Ccircle cx='400' cy='130' r='30'/%3E%3Cpath d='M352 180c0-24 22-40 48-40s48 16 48 40l12 90h-120z'/%3E%3Cpath d='M348 190l-58-34 12-20 64 34zM452 190l58-34-12-20-64 34z'/%3E%3Cpath d='M368 270h20l-6 70 24 6-4 18-32-8zM432 270h-20l6 70-24 6 4 18 32-8z'/%3E%3C/g%3E%3Cg fill='%23e5432b' opacity='0.9'%3E%3Crect x='330' y='330' width='140' height='12' rx='6'/%3E%3C/g%3E%3Cg fill='%23ffd9a0' opacity='0.75'%3E%3Ccircle cx='120' cy='90' r='5'/%3E%3Ccircle cx='680' cy='120' r='4'/%3E%3Ccircle cx='700' cy='330' r='6'/%3E%3Ccircle cx='90' cy='300' r='4'/%3E%3C/g%3E%3Crect x='0' y='392' width='800' height='58' fill='%23140d0b' opacity='0.85'/%3E%3Ctext x='400' y='428' text-anchor='middle' font-family='sans-serif' font-size='20' letter-spacing='8' fill='%23f6e3c8'%3E冬 夜 广 场 十 八 拍%3C/text%3E%3C/svg%3E" alt="冬夜广场十八拍东北猛男舞正片封面，红色灯光下的舞者剪影" width="800" height="450">
+            <span class="play">正片 · 12:40</span>
+          </div>
+          <div class="body">
+            <h3>冬夜广场十八拍：零下十九度的一次完整合练</h3>
+            <p>哈尔滨道外的一支民间舞队，在零下十九度的夜里完成了十八拍完整合练。全程一镜到底，没有暖手贴、没有补光，只有路灯和一台借来的相机。片子保留了所有失误：第三拍有人滑倒，第九拍队形散了，但没有人停下来。这是我们今年最想推荐的一支东北猛男舞作品，因为它把“扛”这个动作拍成了生活本身。</p>
+            <div class="tagline">
+              <span class="tag">城市现场</span><span class="tag grey">一镜到底</span><span class="tag grey">哈尔滨</span>
+            </div>
+            <div class="vrow" style="border:0;padding:14px 0 0;background:transparent;box-shadow:none;transform:none">
+              <div class="meta">编舞：老铁三宝 · 摄影：灯塔小队 · 播放 128.6 万 · 点赞 9.4 万 · 收藏 3.1 万</div>
+              <div class="act">
+                <button class="iconbtn like-btn" data-count="94000" aria-label="点赞冬夜广场十八拍"><span class="ic">♥</span><span class="num">9.4万</span></button>
+                <button class="iconbtn save-btn" aria-label="收藏冬夜广场十八拍"><span class="ic">☆</span><span class="txt">收藏</span></button>
+                <button class="iconbtn copy-btn" data-title="冬夜广场十八拍" aria-label="复制冬夜广场十八拍链接">↗ 分享</button>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <div class="focus-list">
+          <div class="focus-item">
+            <span class="idx">01</span>
+            <div>
+              <h4>从零学东北猛男舞：三个动作拆解，四十岁也能跟上</h4>
+              <p>把基础八拍拆成三步，每步配慢速示范与常见错误，适合第一次接触这个品类的新观众。</p>
+              <div class="meta">教程干货 · 阿城大勇 · 播放 62.3 万 · 收藏 5.8 万</div>
+            </div>
+          </div>
+          <div class="focus-item">
+            <span class="idx">02</span>
+            <div>
+              <h4>货运站收工之后：六个人在空车厢里跳完一整段</h4>
+              <p>白天拉货，晚上排练。这支片子没有剧本，拍摄者就是舞队里的司机本人。</p>
+              <div class="meta">日常记录 · 货运站六人组 · 播放 48.9 万 · 点赞 4.2 万</div>
+            </div>
+          </div>
+          <div class="focus-item">
+            <span class="idx">03</span>
+            <div>
+              <h4>编舞幕后：一段九十秒的舞，改了十一版队形</h4>
+              <p>导演把排练室的白板拍了下来，从第一版到最终版，能清楚看到东北猛男舞如何组织人群。</p>
+              <div class="meta">创作幕后 · 白板编舞室 · 播放 31.4 万 · 收藏 1.9 万</div>
+            </div>
+          </div>
+          <div class="focus-item">
+            <span class="idx">04</span>
+            <div>
+              <h4>南方的东北猛男舞：广州天台上的第一次合练</h4>
+              <p>一支由本地舞者组成的队伍，把动作改得更轻，却保留了最有劲的那一拍。</p>
+              <div class="meta">城市探索 · 天台舞队 · 播放 27.7 万 · 点赞 2.6 万</div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <h3 style="margin:44px 0 16px;font-size:19px">更多东北猛男舞视频条目</h3>
+      <div class="vlist">
+        <article class="vrow">
+          <div>
+            <h4>澡堂门口的即兴：热水气里跳出来的即兴八拍</h4>
+            <p>拍摄者说，这是他们每年入冬的第一支片子，雾气就是天然的舞台效果。</p>
+            <div class="tagline"><span class="tag">在地文化</span><span class="tag grey">即兴</span><span class="tag grey">治愈影像</span></div>
+            <div class="meta">作者：大澡堂摄影 · 播放 22.1 万 · 点赞 2.0 万 · 收藏 8600</div>
+          </div>
+          <div class="act">
+            <button class="iconbtn like-btn" data-count="20000"><span class="ic">♥</span><span class="num">2.0万</span></button>
+            <button class="iconbtn save-btn"><span class="ic">☆</span><span class="txt">收藏</span></button>
+            <button class="iconbtn copy-btn" data-title="澡堂门口的即兴">↗ 分享</button>
+          </div>
+        </article>
+        <article class="vrow">
+          <div>
+            <h4>婚庆舞台实战：如何在三十秒内把全场喊起来</h4>
+            <p>一位从业十二年的婚庆司仪，讲东北猛男舞在真实商业场合里的节奏控制。</p>
+            <div class="tagline"><span class="tag">经验分享</span><span class="tag grey">商业场合</span></div>
+            <div class="meta">作者：司仪老魏 · 播放 19.8 万 · 点赞 1.7 万 · 收藏 1.2 万</div>
+          </div>
+          <div class="act">
+            <button class="iconbtn like-btn" data-count="17000"><span class="ic">♥</span><span class="num">1.7万</span></button>
+            <button class="iconbtn save-btn"><span class="ic">☆</span><span class="txt">收藏</span></button>
+            <button class="iconbtn copy-btn" data-title="婚庆舞台实战">↗ 分享</button>
+          </div>
+        </article>
+        <article class="vrow">
+          <div>
+            <h4>五十岁开始跳舞：社区大爷的九十天记录</h4>
+            <p>从跟不上拍子到能带一段完整动作，三个月的变化被剪进了一支七分钟的片子。</p>
+            <div class="tagline"><span class="tag">人物访谈</span><span class="tag grey">成长</span><span class="tag grey">陪伴</span></div>
+            <div class="meta">作者：社区影像组 · 播放 35.2 万 · 点赞 3.8 万 · 收藏 2.2 万</div>
+          </div>
+          <div class="act">
+            <button class="iconbtn like-btn" data-count="38000"><span class="ic">♥</span><span class="num">3.8万</span></button>
+            <button class="iconbtn save-btn"><span class="ic">☆</span><span class="txt">收藏</span></button>
+            <button class="iconbtn copy-btn" data-title="五十岁开始跳舞">↗ 分享</button>
+          </div>
+        </article>
+        <article class="vrow">
+          <div>
+            <h4>动作纠错专场：十个最常见的翻车瞬间</h4>
+            <p>评论区征集来的翻车视频，被教练逐帧讲解，笑着看完还能学会。</p>
+            <div class="tagline"><span class="tag">实用技巧</span><span class="tag grey">教学</span></div>
+            <div class="meta">作者：教练铁蛋 · 播放 26.5 万 · 点赞 2.9 万 · 收藏 1.6 万</div>
+          </div>
+          <div class="act">
+            <button class="iconbtn like-btn" data-count="29000"><span class="ic">♥</span><span class="num">2.9万</span></button>
+            <button class="iconbtn save-btn"><span class="ic">☆</span><span class="txt">收藏</span></button>
+            <button class="iconbtn copy-btn" data-title="动作纠错专场">↗ 分享</button>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ 专题企划 ============ -->
+  <section class="sec" id="special" aria-labelledby="specialTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <div>
+          <p class="eyebrow">专 题 企 划</p>
+          <h2 id="specialTitle">东北猛男舞的三个长期专题</h2>
+          <p>每个专题都在持续更新。你可以看到进度、条目与参与方式。</p>
+        </div>
+      </div>
+      <div class="specials">
+        <article class="special">
+          <span class="status">更新中 · 第 12 期</span>
+          <h3>冬训季：把冬天跳成主场</h3>
+          <p>每年入冬启动的旗舰企划，记录北方城市在低温里的排练与合练，也收录南方舞队的对照版本。</p>
+          <ul>
+            <li>零下十九度的十八拍（正片）</li>
+            <li>澡堂门口的热气即兴（短纪录）</li>
+            <li>冬训动作包：三组热身拆解（教程）</li>
+          </ul>
+        </article>
+        <article class="special">
+          <span class="status">长期开放</span>
+          <h3>百城合练：一座城市，一段八拍</h3>
+          <p>以城市为单位征集同一段八拍的本地演绎，剪辑成横跨全国的接力片。目前已覆盖四十八座城市。</p>
+          <ul>
+            <li>哈尔滨站 · 中央大街夜拍</li>
+            <li>广州站 · 天台轻量版</li>
+            <li>昆明站 · 高原节奏调整版</li>
+          </ul>
+        </article>
+        <article class="special">
+          <span class="status">征集倒计时</span>
+          <h3>编舞挑战：给我一个八拍</h3>
+          <p>面向所有创作者的动作设计比赛。提交原创八拍，社区投票与专业评审各占一半，优胜作品进入官方教学库。</p>
+          <ul>
+            <li>报名入口与提交规范</li>
+            <li>往届优胜作品回看</li>
+            <li>评审标准与版权说明</li>
+          </ul>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ 创作者：双列简介 ============ -->
+  <section class="sec bg-alt" id="authors" aria-labelledby="authorsTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <div>
+          <p class="eyebrow">创 作 者 矩 阵</p>
+          <h2 id="authorsTitle">东北猛男舞的创作者：他们让这个品类有口碑</h2>
+          <p>每位创作者都经过实名与作品审核。点击头像旁的“简介”可查看完整档案。</p>
+        </div>
+        <a class="side-link" href="#submit">成为创作者 →</a>
+      </div>
+      <div class="authors">
+        <article class="author">
+          <div class="avatar" style="background:linear-gradient(135deg,#e5432b,#7d1c10)">铁</div>
+          <div>
+            <h3>教练铁蛋</h3>
+            <p class="field">动作教学 · 健身交叉</p>
+            <p>退役健身教练，把力量训练的逻辑搬进东北猛男舞。擅长把复杂动作拆成三步，视频里的慢放和纠错标注被大量舞队当作训练素材。坚持每支教程都亲自示范三遍，反对只讲不练。</p>
+            <div class="nums"><span>作品 <b>386</b></span><span>粉丝 <b>42.7万</b></span><button class="iconbtn" data-author="教练铁蛋：退役健身教练，东北猛男舞动作教学垂类头部创作者，累计发布386支教程，擅长动作拆解与常见错误纠正。">简介</button></div>
+          </div>
+        </article>
+        <article class="author">
+          <div class="avatar" style="background:linear-gradient(135deg,#c9a227,#7a5c0f)">灯</div>
+          <div>
+            <h3>灯塔小队</h3>
+            <p class="field">城市夜拍 · 现场纪录</p>
+            <p>四人拍摄小组，专拍夜里的广场与街头。他们坚持自然光与一镜到底，认为东北猛男舞的力量来自真实环境。冬夜系列全部在零下环境中完成，机器曾冻到自动关机。</p>
+            <div class="nums"><span>作品 <b>214</b></span><span>粉丝 <b>31.5万</b></span><button class="iconbtn" data-author="灯塔小队：四人城市夜拍小组，专注东北猛男舞现场纪录，坚持自然光、一镜到底的拍摄方式，代表作冬夜广场系列。">简介</button></div>
+          </div>
+        </article>
+        <article class="author">
+          <div class="avatar" style="background:linear-gradient(135deg,#3f6c9a,#1a2f47)">六</div>
+          <div>
+            <h3>货运站六人组</h3>
+            <p class="field">日常记录 · 素人舞队</p>
+            <p>六位货运司机的自发舞队，白天跑车、晚上排练。他们的视频没有运镜技巧，却因为真实的疲惫与笑声被大量转发。团队约定：不管多累，每周至少合练一次。</p>
+            <div class="nums"><span>作品 <b>97</b></span><span>粉丝 <b>18.3万</b></span><button class="iconbtn" data-author="货运站六人组：六位货运司机的自发舞队，以真实日常记录走红，作品多在收工后的空车厢与停车场完成拍摄。">简介</button></div>
+          </div>
+        </article>
+        <article class="author">
+          <div class="avatar" style="background:linear-gradient(135deg,#5f8b6b,#22402c)">白</div>
+          <div>
+            <h3>白板编舞室</h3>
+            <p class="field">编舞设计 · 幕后拆解</p>
+            <p>一个把编舞过程完全公开的工作室。每支作品都会同步发布白板推演视频，从队形到呼吸点全部标注。他们认为创作幕后本身就是内容，透明比神秘更有说服力。</p>
+            <div class="nums"><span>作品 <b>152</b></span><span>粉丝 <b>24.9万</b></span><button class="iconbtn" data-author="白板编舞室：专注编舞设计与过程公开的工作室，以白板推演视频著称，长期为多支城市舞队提供动作设计支持。">简介</button></div>
+          </div>
+        </article>
+        <article class="author">
+          <div class="avatar" style="background:linear-gradient(135deg,#8a5fa8,#3c2050)">阿</div>
+          <div>
+            <h3>阿城大勇</h3>
+            <p class="field">新人教学 · 零基础友好</p>
+            <p>从零基础学员一路跳到教学创作者，最懂第一次上场时的紧张。他的视频节奏慢、话不多、示范足，被新观众称为“入门第一课”。坚持回复每条新手提问。</p>
+            <div class="nums"><span>作品 <b>203</b></span><span>粉丝 <b>27.6万</b></span><button class="iconbtn" data-author="阿城大勇：零基础教学创作者，以慢节奏示范与耐心答疑著称，是许多新观众接触东北猛男舞的第一位老师。">简介</button></div>
+          </div>
+        </article>
+        <article class="author">
+          <div class="avatar" style="background:linear-gradient(135deg,#c26b3a,#5c2c12)">魏</div>
+          <div>
+            <h3>司仪老魏</h3>
+            <p class="field">商业实战 · 行业观察</p>
+            <p>十二年婚庆司仪，把东北猛男舞带上过上千个真实舞台。他讲的不是动作，而是节奏、控场与观众情绪。行业观察系列被不少商业团队当作参考。</p>
+            <div class="nums"><span>作品 <b>118</b></span><span>粉丝 <b>15.4万</b></span><button class="iconbtn" data-author="司仪老魏：十二年婚庆司仪，专注东北猛男舞在商业场合的实战经验与行业观察，作品以控场技巧与节奏分析见长。">简介</button></div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ 榜单数据 ============ -->
+  <section class="sec" id="boards" aria-labelledby="boardsTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <div>
+          <p class="eyebrow">榜 单 数 据</p>
+          <h2 id="boardsTitle">东北猛男舞本周三张榜：热度、新人、口碑</h2>
+          <p>数据每周一更新，统计周期为自然周，去重后计入有效播放与互动。</p>
+        </div>
+      </div>
+      <div class="boards">
+        <div class="board">
+          <h3>热度榜 <small>本周</small></h3>
+          <ol>
+            <li><span class="r">1</span><b>冬夜广场十八拍</b><span>128.6万</span></li>
+            <li><span class="r">2</span><b>三个动作拆解</b><span>62.3万</span></li>
+            <li><span class="r">3</span><b>货运站收工之后</b><span>48.9万</span></li>
+            <li><span class="r">4</span><b>五十岁开始跳舞</b><span>35.2万</span></li>
+            <li><span class="r">5</span><b>编舞幕后十一版</b><span>31.4万</span></li>
+            <li><span class="r">6</span><b>南方天台第一次合练</b><span>27.7万</span></li>
+          </ol>
+        </div>
+        <div class="board">
+          <h3>新人榜 <small>近 30 天</small></h3>
+          <ol>
+            <li><span class="r">1</span><b>县城夜市小分队</b><span>首作 12.4万</span></li>
+            <li><span class="r">2</span><b>宿舍地板舞团</b><span>首作 9.8万</span></li>
+            <li><span class="r">3</span><b>早市五点组</b><span>首作 8.1万</span></li>
+            <li><span class="r">4</span><b>汽修厂三兄弟</b><span>首作 7.6万</span></li>
+            <li><span class="r">5</span><b>海边小城合练</b><span>首作 6.9万</span></li>
+          </ol>
+        </div>
+        <div class="board">
+          <h3>口碑榜 <small>评分维度</small></h3>
+          <ol>
+            <li><span class="r">1</span><b>动作纠错专场</b><span>9.6 分</span></li>
+            <li><span class="r">2</span><b>冬训动作包</b><span>9.5 分</span></li>
+            <li><span class="r">3</span><b>澡堂门口即兴</b><span>9.4 分</span></li>
+            <li><span class="r">4</span><b>婚庆舞台实战</b><span>9.2 分</span></li>
+            <li><span class="r">5</span><b>白板编舞推演</b><span>9.1 分</span></li>
+          </ol>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ 品牌故事时间线 + 图文索引 ============ -->
+  <section class="sec bg-alt" id="story" aria-labelledby="storyTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <div>
+          <p class="eyebrow">品 牌 故 事</p>
+          <h2 id="storyTitle">东北猛男舞是怎么一路跳过来的</h2>
+          <p>从一段广场舞视频到一个持续运营的视频品牌，我们把关键节点留在这里。</p>
+        </div>
+      </div>
+      <div class="timeline">
+        <div class="tl-item">
+          <p class="yr">2016 · 起点</p>
+          <h3>第一段被拍下来的广场八拍</h3>
+          <p>一位路人用手机拍下哈尔滨某广场的即兴合练，视频在本地论坛传播，“东北猛男舞”这个叫法第一次被写进标题。没有团队、没有设备，只有一段完整的三分钟。</p>
+        </div>
+        <div class="tl-item">
+          <p class="yr">2019 · 成团</p>
+          <h3>从散装舞队到固定创作者群体</h3>
+          <p>六支常驻舞队开始固定周更，动作开始有统一命名。平台早期以社区帖子形式运作，靠舞者之间互相转介绍，形成最初的创作者名录。</p>
+        </div>
+        <div class="tl-item">
+          <p class="yr">2022 · 品牌化</p>
+          <h3>东北猛男舞官方网站上线</h3>
+          <p>内容上传、版权声明、教程分类、同城合练四大功能落地。平台确立原创与正版的基本规则，并开始为创作者提供激励与培训。</p>
+        </div>
+        <div class="tl-item">
+          <p class="yr">2024 · 走出去</p>
+          <h3>百城合练计划启动</h3>
+          <p>同一段八拍在四十八座城市被演绎，南方舞队的轻量版让这个品类的边界被拓宽。行业观察者开始把东北猛男舞视为一种城市文化现象。</p>
+        </div>
+        <div class="tl-item">
+          <p class="yr">2026 · 持续运营</p>
+          <h3>冬训季做到第十二期</h3>
+          <p>平台累计原创视频超过三千八百条，签约创作者一百二十余位。我们依然把“真实、温暖、有力量”作为选片标准，把用户至上写进每一次产品迭代。</p>
+        </div>
+      </div>
+
+      <h3 style="margin:52px 0 18px;font-size:19px">东北猛男舞图文索引</h3>
+      <div class="idxgrid">
+        <article class="idxcard">
+          <img src="data:image/svg+xml;utf8,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 640 400'%3E%3Crect width='640' height='400' fill='%231f2a3a'/%3E%3Cg stroke='%234f6f96' stroke-width='3' opacity='0.6'%3E%3Cpath d='M0 320h640M0 280h640'/%3E%3C/g%3E%3Cg fill='%23dfe8f4'%3E%3Ccircle cx='220' cy='150' r='24'/%3E%3Cpath d='M182 190c0-18 17-30 38-30s38 12 38 30l10 80h-96z'/%3E%3Cpath d='M180 198l-44-26 9-16 50 26zM258 198l44-26-9-16-50 26z'/%3E%3Cpath d='M196 268h16l-5 60 20 5-3 14-28-6zM244 268h-16l5 60-20 5 3 14 28-6z'/%3E%3C/g%3E%3Cg fill='%238fb3dd' opacity='0.8'%3E%3Ccircle cx='470' cy='120' r='4'/%3E%3Ccircle cx='520' cy='200' r='5'/%3E%3Ccircle cx='450' cy='250' r='3'/%3E%3C/g%3E%3Ctext x='470' y='330' text-anchor='middle' font-family='sans-serif' font-size='17' letter-spacing='4' fill='%23c7d8ee'%3E城 市 夜 拍%3C/text%3E%3C/svg%3E" alt="东北猛男舞城市夜拍图文索引封面，蓝灰背景中的舞者剪影" width="640" height="400">
+          <div class="body"><h3>城市夜拍方法论</h3><p>在没有灯光的广场，如何拍出有层次的东北猛男舞现场。</p></div>
+        </article>
+        <article class="idxcard">
+          <img src="data:image/svg+xml;utf8,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 640 400'%3E%3Crect width='640' height='400' fill='%23302a1e'/%3E%3Cg fill='%23e8c884'%3E%3Crect x='70' y='70' width='180' height='12' rx='6'/%3E%3Crect x='70' y='104' width='120' height='10' rx='5'/%3E%3Crect x='70' y='200' width='220' height='10' rx='5'/%3E%3Crect x='70' y='234' width='160' height='10' rx='5'/%3E%3Crect x='70' y='268' width='200' height='10' rx='5'/%3E%3C/g%3E%3Cg fill='%23f4e6d4'%3E%3Ccircle cx='470' cy='150' r='28'/%3E%3Cpath d='M426 194c0-20 20-34 44-34s44 14 44 34l12 92h-112z'/%3E%3C/g%3E%3Cg fill='%23c9a227' opacity='0.85'%3E%3Crect x='420' y='320' width='140' height='10' rx='5'/%3E%3C/g%3E%3Ctext x='320' y='360' text-anchor='middle' font-family='sans-serif' font-size='17' letter-spacing='4' fill='%23e8c884'%3E训 练 笔 记%3C/text%3E%3C/svg%3E" alt="东北猛男舞训练笔记图文索引封面，暖金色笔记与舞者图形" width="640" height="400">
+          <div class="body"><h3>训练笔记公开</h3><p>创作者把三个月的动作笔记整理成可下载的清单。</p></div>
+        </article>
+        <article class="idxcard">
+          <img src="data:image/svg+xml;utf8,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 640 400'%3E%3Crect width='640' height='400' fill='%232a1d23'/%3E%3Cg fill='none' stroke='%23e5432b' stroke-width='3' opacity='0.7'%3E%3Ccircle cx='320' cy='200' r='110'/%3E%3Ccircle cx='320' cy='200' r='70'/%3E%3C/g%3E%3Cg fill='%23f6d9c8'%3E%3Ccircle cx='320' cy='150' r='26'/%3E%3Cpath d='M278 190c0-18 19-30 42-30s42 12 42 30l10 70h-104z'/%3E%3C/g%3E%3Cg fill='%23e5432b'%3E%3Crect x='250' y='300' width='140' height='10' rx='5'/%3E%3C/g%3E%3Ctext x='320' y='356' text-anchor='middle' font-family='sans-serif' font-size='17' letter-spacing='4' fill='%23f6d9c8'%3E编 舞 白 板%3C/text%3E%3C/svg%3E" alt="东北猛男舞编舞白板图文索引封面，暗红背景与圆形队形图" width="640" height="400">
+          <div class="body"><h3>白板推演实录</h3><p>从队形到呼吸点，一组看得懂的编舞幕后图。</p></div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ 用户评价：双列短评 ============ -->
+  <section class="sec" id="reviews" aria-labelledby="reviewsTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <div>
+          <p class="eyebrow">用 户 评 价</p>
+          <h2 id="reviewsTitle">东北猛男舞社区里的真实反馈</h2>
+          <p>以下评价来自平台用户与创作者，均已获授权展示，保留原话与长度差异。</p>
+        </div>
+      </div>
+      <div class="comments">
+        <div class="comment">
+          <span class="quote">”</span>
+          <div class="who"><div class="avatar" style="background:linear-gradient(135deg,#e5432b,#7d1c10)">林</div><div><b>林场小许</b><br><span>新观众 · 关注 2 个月</span></div></div>
+          <p>第一次点进来是看我爸跳的那段社区合练，结果一口气刷了两个小时。本来以为会很土，看完发现特别有力量。</p>
+          <div class="stars">★★★★★</div>
+        </div>
+        <div class="comment">
+          <span class="quote">”</span>
+          <div class="who"><div class="avatar" style="background:linear-gradient(135deg,#3f6c9a,#1a2f47)">宋</div><div><b>宋师傅</b><br><span>创作者 · 作品 41</span></div></div>
+          <p>上传流程是我用过最省心的，版权声明那块写得很清楚。以前发作品总怕被人搬走，现在总算踏实了。</p>
+          <div class="stars">★★★★★</div>
+        </div>
+        <div class="comment">
+          <span class="quote">”</span>
+          <div class="who"><div class="avatar" style="background:linear-gradient(135deg,#c9a227,#7a5c0f)">阿</div><div><b>阿喆</b><br><span>创作者 · 关注 8 个月</span></div></div>
+          <p>教程的慢放标注帮了大忙。我在县里自己组了七个人，全是零基础，跟着练了一个多月，现在能完整跳一段了。</p>
+          <div class="stars">★★★★☆</div>
+        </div>
+        <div class="comment">
+          <span class="quote">”</span>
+          <div class="who"><div class="avatar" style="background:linear-gradient(135deg,#5f8b6b,#22402c)">C</div><div><b>小城咖啡馆</b><br><span>合作品牌 · 本地商户</span></div></div>
+          <p>我们店做过一次线下合练的场地支持，平台对接很专业，拍摄也没有影响正常营业，后来客流量确实涨了。</p>
+          <div class="stars">★★★★★</div>
+        </div>
+        <div class="comment">
+          <span class="quote">”</span>
+          <div class="who"><div class="avatar" style="background:linear-gradient(135deg,#8a5fa8,#3c2050)">大</div><div><b>大刘不加班</b><br><span>新观众 · 关注 3 周</span></div></div>
+          <p>评论区挺有意思的，都是各地舞队互相约练。就是视频偶尔太长了，希望能出个五分钟以内的合集版。</p>
+          <div class="stars">★★★★☆</div>
+        </div>
+        <div class="comment">
+          <span class="quote">”</span>
+          <div class="who"><div class="avatar" style="background:linear-gradient(135deg,#c26b3a,#5c2c12)">舞</div><div><b>舞队小会计</b><br><span>创作者 · 作品 12</span></div></div>
+          <p>唯一想提的建议是投稿审核时间能不能再短一点，我们队每次拍完都很想马上发出来，等两三天有点着急。</p>
+          <div class="stars">★★★★☆</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ 企业动态 / 更新日志 ============ -->
+  <section class="sec bg-alt" id="updates" aria-labelledby="updatesTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <div>
+          <p class="eyebrow">企 业 动 态</p>
+          <h2 id="updatesTitle">东北猛男舞官方发布与更新日志</h2>
+          <p>产品迭代、内容计划与社区规则调整都会在这里公示。</p>
+        </div>
+      </div>
+      <div class="updates">
+        <div class="update">
+          <time datetime="2026-11-28">2026-11-28</time>
+          <div>
+            <h3>冬训季第 12 期正片与动作包同步上线</h3>
+            <p>正片《冬夜广场十八拍》已发布，配套训练动作包可在教程专区下载，含三组热身与两版慢速示范。</p>
+          </div>
+        </div>
+        <div class="update">
+          <time datetime="2026-11-20">2026-11-20</time>
+          <div>
+            <h3>创作者激励计划 2027 版规则公示</h3>
+            <p>新增新人首作流量扶持与季度口碑奖，版权声明工具升级为强制填写，审核流程环节不变。</p>
+          </div>
+        </div>
+        <div class="update">
+          <time datetime="2026-11-12">2026-11-12</time>
+          <div>
+            <h3>同城合练地图开放四十八城</h3>
+            <p>地图新增昆明、南宁、呼和浩特等六座城市，舞队可自行登记固定合练时间与公开场地。</p>
+          </div>
+        </div>
+        <div class="update">
+          <time datetime="2026-11-05">2026-11-05</time>
+          <div>
+            <h3>编舞挑战第三季开始征集</h3>
+            <p>面向所有创作者征集原创八拍，报名截止 12 月 20 日，优胜作品将进入官方教学库并获署名展示。</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ 合作品牌 ============ -->
+  <section class="sec" id="partners" aria-labelledby="partnersTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <div>
+          <p class="eyebrow">合 作 伙 伴</p>
+          <h2 id="partnersTitle">与东北猛男舞一起推动品类成长的伙伴</h2>
+          <p>我们只与尊重原创、尊重创作者的品牌合作，所有合作内容均标注商业关系。</p>
+        </div>
+      </div>
+      <div class="partners">
+        <div class="partner">北岸影像<small>设备支持</small></div>
+        <div class="partner">老铁运动<small>服饰合作</small></div>
+        <div class="partner">城市广场计划<small>场地共建</small></div>
+        <div class="partner">小城咖啡馆<small>线下合练</small></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ FAQ ============ -->
+  <section class="sec bg-alt" id="faq" aria-labelledby="faqTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <div>
+          <p class="eyebrow">帮 助 中 心</p>
+          <h2 id="faqTitle">关于东北猛男舞官网的常见问题</h2>
+          <p>如果这里没有你要的答案，可以在投稿弹窗里留言，我们会在两个工作日内回复。</p>
+        </div>
+      </div>
+      <div class="faq">
+        <details>
+          <summary>东北猛男舞是专业舞蹈吗？零基础能跳吗？</summary>
+          <p>它更接近一种大众舞蹈品类，动作设计以可学习为前提。平台教程按零基础、进阶、编舞三档分类，绝大多数新观众跟练两周左右就能完成一段基础八拍。</p>
+        </details>
+        <details>
+          <summary>我拍了一段视频，怎么上传到官网？</summary>
+          <p>点击页面右下或投稿入口的“投稿你的作品”，填写作品名、作者、拍摄地与版权声明即可提交。审核周期通常为一到三个工作日，通过后可在创作者中心查看数据。</p>
+        </details>
+        <details>
+          <summary>平台对搬运和二次剪辑是什么态度？</summary>
+          <p>未经原作者授权的完整搬运一律下架。评论、教学、评测类二次创作允许使用不超过三十秒的片段，但必须标注原作出处，且不得用于商业推广。</p>
+        </details>
+        <details>
+          <summary>我想在本地组织合练，平台能提供什么支持？</summary>
+          <p>可以在同城合练地图登记时间与场地，平台会同步到城市页面。符合条件的舞队可申请拍摄支持与动作指导，具体规则见创作者中心公告。</p>
+        </details>
+        <details>
+          <summary>商业合作怎么联系？</summary>
+          <p>合作邮箱与商务通道在页脚与投稿弹窗中均有列出。我们会对合作内容进行品质与调性评估，确保不损害社区氛围与创作者权益。</p>
+        </details>
+        <details>
+          <summary>为什么有些视频标注了“商业合作”？</summary>
+          <p>凡是涉及品牌付费、产品置换或场地赞助的内容，平台要求创作者明确标注。这是对观众的尊重，也是维持内容生态可信度的基本规则。</p>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ 投稿 / 联系 ============ -->
+  <section class="sec" id="submit" aria-labelledby="submitTitle">
+    <div class="wrap">
+      <div class="submit-wrap">
+        <div>
+          <h2 id="submitTitle">把你的东北猛男舞拍下来，交给这个平台</h2>
+          <p>不需要专业设备，一部手机就够。我们更在意你跳的那一刻是否真实。投稿通过后，作品会进入每周精选候选池，并有机会参与百城合练计划。</p>
+          <div class="btns">
+            <button class="btn btn-primary" id="openSubmit">立即投稿</button>
+            <button class="btn btn-ghost" id="openContact">联系与合作</button>
+          </div>
+        </div>
+        <div>
+          <p style="margin:0;color:#a9a193;font-size:13.5px;line-height:2">
+            投稿邮箱：create@example-brand.cn<br>
+            商务合作：brand@example-brand.cn<br>
+            社区共建：community@example-brand.cn<br>
+            工作日 09:30–18:30 在线
+          </p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="footgrid">
+      <div class="fbrand">
+        <b>东北猛男舞</b>
+        <p>东北猛男舞官方网站，专注原创高清舞蹈影像与创作者内容生态，深耕垂直领域，持续运营值得信赖的视频品牌社区。</p>
+        <p style="font-size:12px;color:#6f6a61">本站所有内容均为原创或已获授权，转载请注明出处。</p>
+      </div>
+      <div>
+        <h4>内容</h4>
+        <a href="#hot">热门内容</a>
+        <a href="#special">专题企划</a>
+        <a href="#boards">榜单数据</a>
+        <a href="#story">品牌故事</a>
+      </div>
+      <div>
+        <h4>社区</h4>
+        <a href="#authors">创作者矩阵</a>
+        <a href="#reviews">用户评价</a>
+        <a href="#submit">投稿入口</a>
+        <a href="#faq">帮助中心</a>
+      </div>
+      <div>
+        <h4>关于</h4>
+        <a href="#about">品牌解析</a>
+        <a href="#updates">企业动态</a>
+        <a href="#partners">合作伙伴</a>
+        <a href="#top">回到顶部</a>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2026 东北猛男舞官方网站 · 版权所有 · 持续运营中</span>
+      <span>备案号：京ICP备00000000号-1 · 原创 正版 高清</span>
+    </div>
+  </div>
+</footer>
+
+<button id="topBtn" aria-label="回到顶部">↑</button>
+<div id="toast" role="status" aria-live="polite"></div>
+
+<dialog id="submitDialog">
+  <div class="dlg-head"><h3>投稿你的东北猛男舞作品</h3><button type="button" data-close aria-label="关闭">×</button></div>
+  <form class="dlg-body" id="submitForm">
+    <label for="sTitle">作品标题</label>
+    <input id="sTitle" name="title" placeholder="例如：雪地里的第一次合练" required>
+    <label for="sAuthor">作者昵称</label>
+    <input id="sAuthor" name="author" placeholder="你的创作者昵称" required>
+    <label for="sCity">拍摄城市</label>
+    <input id="sCity" name="city" placeholder="例如：哈尔滨">
+    <label for="sDesc">作品简述</label>
+    <textarea id="sDesc" name="desc" rows="3" placeholder="简单说说这段舞的故事"></textarea>
+    <button class="btn btn-primary" type="submit">提交审核</button>
+  </form>
+</dialog>
+
+<dialog id="contactDialog">
+  <div class="dlg-head"><h3>联系与商务合作</h3><button type="button" data-close aria-label="关闭">×</button></div>
+  <div class="dlg-body">
+    <p style="margin-top:0">投稿与内容合作：create@example-brand.cn<br>品牌与场地合作：brand@example-brand.cn<br>社区规则反馈：community@example-brand.cn</p>
+    <p style="color:#6f6a61;font-size:13px">我们会在工作日两个工作日内回复，涉及商业合作的内容会同步标注合作关系。</p>
+  </div>
+</dialog>
+
+<dialog id="authorDialog">
+  <div class="dlg-head"><h3>创作者简介</h3><button type="button" data-close aria-label="关闭">×</button></div>
+  <div class="dlg-body"><p id="authorText" style="margin:0"></p></div>
+</dialog>
+
+<script>
+(function(){
+  "use strict";
+
+  /* ---------- 移动端导航 ---------- */
+  var burger = document.getElementById('burger');
+  var mobileNav = document.getElementById('mobileNav');
+  if(burger && mobileNav){
+    burger.addEventListener('click', function(){
+      var open = mobileNav.classList.toggle('open');
+      burger.setAttribute('aria-expanded', open ? 'true' : 'false');
+      burger.textContent = open ? '× 收起' : '☰ 菜单';
+    });
+    mobileNav.querySelectorAll('a').forEach(function(a){
+      a.addEventListener('click', function(){
+        mobileNav.classList.remove('open');
+        burger.setAttribute('aria-expanded','false');
+        burger.textContent = '☰ 菜单';
+      });
+    });
+  }
+
+  /* ---------- 搜索反馈 ---------- */
+  var searchForm = document.getElementById('searchForm');
+  var searchInput = document.getElementById('searchInput');
+  var feedback = document.getElementById('searchFeedback');
+  var pool = [
+    '冬夜广场十八拍','零基础三个动作','货运站收工之后','五十岁开始跳舞',
+    '编舞幕后十一版','南方天台合练','澡堂门口即兴','婚庆舞台实战',
+    '动作纠错专场','白板推演实录','百城合练','冬训动作包'
+  ];
+  if(searchForm){
+    searchForm.addEventListener('submit', function(e){
+      e.preventDefault();
+      var q = (searchInput.value || '').trim();
+      if(!q){
+        feedback.textContent = '请输入舞队、教程或城市名称再搜索。';
+        feedback.style.display = 'block';
+        return;
+      }
+      var hit = pool.filter(function(t){ return t.indexOf(q) > -1; });
+      if(hit.length){
+        feedback.textContent = '为你找到 ' + hit.length + ' 条相关东北猛男舞内容：' + hit.slice(0,3).join('、');
+        feedback.style.color = '#3f6c9a';
+      }else{
+        feedback.textContent = '暂未找到“' + q + '”的直接结果，可尝试“教程”“合练”“城市”等关键词。';
+        feedback.style.color = '#e5432b';
+      }
+      feedback.style.display = 'block';
+    });
+  }
+
+  /* ---------- Toast ---------- */
+  var toastEl = document.getElementById('toast');
+  var toastTimer = null;
+  function toast(msg){
+    if(!toastEl) return;
+    toastEl.textContent = msg;
+    toastEl.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toastEl.classList.remove('show'); }, 2200);
+  }
+
+  /* ---------- 点赞 ---------- */
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var numEl = btn.querySelector('.num');
+      var base = parseInt(btn.dataset.count || '0', 10);
+      var liked = btn.classList.toggle('liked');
+      var val = liked ? base + 1 : base;
+      if(val >= 10000){
+        numEl.textContent = (val/10000).toFixed(1).replace(/\.0$/,'') + '万';
+      }else{
+        numEl.textContent = String(val);
+      }
+      toast(liked ? '已点赞，感谢支持原创内容' : '已取消点赞');
+    });
+  });
+
+  /* ---------- 收藏 ---------- */
+  document.querySelectorAll('.save-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var on = btn.classList.toggle('saved');
+      var ic = btn.querySelector('.ic');
+      var txt = btn.querySelector('.txt');
+      if(ic) ic.textContent = on ? '★' : '☆';
+      if(txt) txt.textContent = on ? '已收藏' : '收藏';
+      toast(on ? '已加入收藏，可在创作者中心查看' : '已取消收藏');
+    });
+  });
+
+  /* ---------- 复制链接 ---------- */
+  document.querySelectorAll('.copy-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var title = btn.dataset.title || '东北猛男舞作品';
+      var text = title + ' - 东北猛男舞官方网站';
+      if(navigator.clipboard && navigator.clipboard.writeText){
+        navigator.clipboard.writeText(text).then(function(){
+          toast('作品链接已复制，欢迎分享给同城舞队');
+        }).catch(function(){
+          toast('复制失败，请手动分享');
+        });
+      }else{
+        toast('当前环境不支持自动复制，请手动分享');
+      }
+    });
+  });
+
+  /* ---------- 作者简介弹窗 ---------- */
+  var authorDialog = document.getElementById('authorDialog');
+  var authorText = document.getElementById('authorText');
+  document.querySelectorAll('[data-author]').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      if(authorText) authorText.textContent = btn.dataset.author;
+      if(authorDialog && authorDialog.showModal) authorDialog.showModal();
+    });
+  });
+
+  /* ---------- 投稿 / 联系弹窗 ---------- */
+  var submitDialog = document.getElementById('submitDialog');
+  var contactDialog = document.getElementById('contactDialog');
+  var openSubmit = document.getElementById('openSubmit');
+  var openContact = document.getElementById('openContact');
+  if(openSubmit && submitDialog){
+    openSubmit.addEventListener('click', function(){ submitDialog.showModal(); });
+  }
+  if(openContact && contactDialog){
+    openContact.addEventListener('click', function(){ contactDialog.showModal(); });
+  }
+  document.querySelectorAll('[data-close]').forEach(function(b){
+    b.addEventListener('click', function(){
+      var d = b.closest('dialog');
+      if(d) d.close();
+    });
+  });
+  document.querySelectorAll('dialog').forEach(function(d){
+    d.addEventListener('click', function(e){
+      if(e.target === d) d.close();
+    });
+  });
+  var submitForm = document.getElementById('submitForm');
+  if(submitForm && submitDialog){
+    submitForm.addEventListener('submit', function(e){
+      e.preventDefault();
+      submitDialog.close();
+      submitForm.reset();
+      toast('投稿已提交，审核结果将在一到三个工作日内通知');
+    });
+  }
+
+  /* ---------- 回到顶部 ---------- */
+  var topBtn = document.getElementById('topBtn');
+  window.addEventListener('scroll', function(){
+    if(!topBtn) return;
+    if(window.scrollY > 480){ topBtn.classList.add('show'); }
+    else{ topBtn.classList.remove('show'); }
+  }, {passive:true});
+  if(topBtn){
+    topBtn.addEventListener('click', function(){
+      window.scrollTo({top:0, behavior:'smooth'});
+    });
+  }
+
+  /* ---------- 核心数据滚动 ---------- */
+  var counted = false;
+  var statEls = document.querySelectorAll('[data-count]');
+  function runCount(){
+    if(counted || !statEls.length) return;
+    counted = true;
+    statEls.forEach(function(el){
+      var target = parseInt(el.dataset.count, 10) || 0;
+      var start = null;
+      var dur = 1200;
+      function step(ts){
+        if(!start) start = ts;
+        var p = Math.min((ts - start)/dur, 1);
+        el.textContent = Math.floor(target * (1 - Math.pow(1-p,3)));
+        if(p < 1) requestAnimationFrame(step);
+        else el.textContent = target;
+      }
+      requestAnimationFrame(step);
+    });
+  }
+  if('IntersectionObserver' in window && statEls.length){
+    var io = new IntersectionObserver(function(entries){
+      entries.forEach(function(en){
+        if(en.isIntersecting){ runCount(); io.disconnect(); }
+      });
+    }, {threshold:0.4});
+    io.observe(statEls[0].closest('.hero-stats') || statEls[0]);
+  }else{
+    runCount();
+  }
+})();
+</script>
+</body>
+                                                </html>
